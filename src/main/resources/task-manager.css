@@ -1,0 +1,84 @@
+.root-pane {
+    -fx-background-color: #f3f6fb;
+    -fx-font-family: "System";
+    -fx-font-size: 16px;
+}
+.page-title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102a43;
+}
+.subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #334e68;
+}
+.section-title {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102a43;
+}
+.form-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 16px;
+    -fx-border-color: #bcccdc;
+    -fx-border-radius: 12px;
+}
+.text-field, .date-picker, .combo-box {
+    -fx-font-size: 16px;
+    -fx-pref-height: 44px;
+}
+.button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 16px;
+    -fx-cursor: hand;
+}
+.primary-button {
+    -fx-background-color: #005fcc;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+}
+.primary-button:hover {
+    -fx-background-color: #004a99;
+}
+.list-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #bcccdc;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 5px;
+}
+.list-cell {
+    -fx-background-color: white;
+    -fx-padding: 4px;
+    -fx-border-color: transparent transparent #d9e2ec transparent;
+    -fx-font-size: 16px;
+}
+.task-row {
+    -fx-background-color: white;
+}
+.task-name {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102a43;
+}
+.completed-task {
+    -fx-strikethrough: true;
+    -fx-text-fill: #334e68;
+}
+.task-meta {
+    -fx-font-size: 14px;
+    -fx-text-fill: #334e68;
+}
+.check-box {
+    -fx-font-size: 18px;
+}
+.feedback {
+    -fx-font-size: 14px;
+    -fx-text-fill: #102a43;
+    -fx-padding: 6px 0 0 0;
+}
+.tooltip {
+    -fx-font-size: 14px;
+}
